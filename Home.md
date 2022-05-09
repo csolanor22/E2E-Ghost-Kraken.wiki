@@ -13,6 +13,14 @@ Contras:
 * Ejecuta las pruebas de forma paralela esto ahorra tiempo pero consume muchos recursos de la máquina
 * Los tiempos de pintado de la página cambian cuando se ejecutan varias pruebas en paralelo, esto hace que algunas pruebas fallen.
 
+***
 
 ## Cypress
+Pros: 
+* Fácil instalación y configuración
+* Permite ser ejecutado visualizando los pasos en el navegador o desatendido
+* Se encuentra mucha documentación que permite generar los scripts de ejecución de pruebas
+
+Contras:
+* Requiere conocimiento de la sintaxis para realizar los scripts
 
