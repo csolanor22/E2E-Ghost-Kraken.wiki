@@ -12,6 +12,7 @@ Contras:
 * Necesita de otras instalaciones para su funcionamiento
 * Ejecuta las pruebas de forma paralela esto ahorra tiempo pero consume muchos recursos de la máquina
 * Los tiempos de pintado de la página cambian cuando se ejecutan varias pruebas en paralelo, esto hace que algunas pruebas fallen.
+* Es difícil programar el orden en que se requieren correr las pruebas.
 
 ***
 
@@ -20,6 +21,7 @@ Pros:
 * Fácil instalación y configuración
 * Permite ser ejecutado visualizando los pasos en el navegador o desatendido
 * Se encuentra mucha documentación que permite generar los scripts de ejecución de pruebas
+* Documenta los hallazgos, con imágenes y videos
 
 Contras:
 * Requiere conocimiento de la sintaxis para realizar los scripts
