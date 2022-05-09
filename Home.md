@@ -25,4 +25,5 @@ Pros:
 
 Contras:
 * Requiere conocimiento de la sintaxis para realizar los scripts
+* Requiere buenos recursos de máquina para realizar las pruebas.
 
