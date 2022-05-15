@@ -26,4 +26,5 @@ Pros:
 Contras:
 * Requiere conocimiento de la sintaxis para realizar los scripts
 * Requiere buenos recursos de máquina para realizar las pruebas.
+* Solo emplea Chrome como navegador para pruebas, lo que limita la validación en otros browsers
 
