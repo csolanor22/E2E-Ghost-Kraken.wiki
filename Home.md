@@ -2,11 +2,13 @@
 ## Resemble.js
 Se escogió la herramienta Resemblejs para las pruebas de regresión visual
 
-*Pros:*
-* Pro1
+**Pros:**
+* El algoritmo detrás de la herramienta que permite la comparación de imágenes, es una herramienta poderosa que puede dar información importante sobre las diferenicias.
+* Se adaptan a diferentes herramientas de pruebas E2E (por ejemplo Playright o Cypress), no depende de una en específico.
 
-*Contras:*
-* Contra 1
+**Contras:**
+* Es necesaria intervención humana para definir si lo que se reporta como un regrasión realmente lo es.
+* Es difícil definir de entrada cuál puede ser un porcentaje de aceptación adecuado.
 
 ***
 
