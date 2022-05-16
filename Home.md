@@ -1,4 +1,15 @@
-# Pros - Contras Herramientas de Pruebas E2E
+# Pros - Contras: Herramientas para pruebas de Regresión visual - VRT
+## Resemble.js
+Se escogió la herramienta Resemblejs para las pruebas de regresión visual
+## Pros
+* Pro1
+
+## Contras
+* Contra 1
+
+***
+
+# Pros - Contras: Herramientas de Pruebas E2E
 
 ## Kraken
 Pros:
