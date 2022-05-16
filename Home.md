@@ -1,10 +1,11 @@
 # Pros - Contras: Herramientas para pruebas de Regresión visual - VRT
 ## Resemble.js
 Se escogió la herramienta Resemblejs para las pruebas de regresión visual
-## Pros
+
+*Pros:*
 * Pro1
 
-## Contras
+*Contras:*
 * Contra 1
 
 ***
